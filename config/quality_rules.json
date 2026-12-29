@@ -1,0 +1,8 @@
+{
+  "rules": [
+    {"name": "Required fields are populated", "category": "Completeness", "type": "not_null", "enabled": true},
+    {"name": "Customer ID is unique", "category": "Uniqueness", "type": "unique", "enabled": true},
+    {"name": "Email format is valid", "category": "Validity", "type": "email", "enabled": true},
+    {"name": "Numeric values are non-negative", "category": "Validity", "type": "non_negative", "enabled": true}
+  ]
+}

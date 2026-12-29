@@ -1,0 +1,13 @@
+{
+  "schema_name": "Customer Standard",
+  "description": "A shared customer record for integrating ecommerce, CRM, and payment sources.",
+  "fields": [
+    {"name": "customer_id", "type": "string", "required": true, "default": null},
+    {"name": "full_name", "type": "string", "required": true, "default": null},
+    {"name": "email_address", "type": "string", "required": true, "default": null},
+    {"name": "phone_number", "type": "string", "required": false, "default": null},
+    {"name": "city", "type": "string", "required": false, "default": null},
+    {"name": "created_date", "type": "date", "required": false, "default": null},
+    {"name": "lifetime_value", "type": "float", "required": false, "default": null}
+  ]
+}
